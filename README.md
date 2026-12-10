@@ -22,20 +22,6 @@ Interactive UI: Smooth animations, transitions, and engaging interactions.
 
 Modern Design: Clean layouts, thoughtful typography, and visually appealing elements.
 
-🛠️ Technologies Used
-
-The website is developed using modern web technologies, including:
-
-Frontend: [Add your frontend framework]
-
-Styling: [Add your styling technology]
-
-Programming Language: [Add your programming language]
-
-Animations: [Add animation libraries, if applicable]
-
-Deployment: [Add your hosting platform]
-
 🚀 Getting Started
 
 Follow these steps to run the project locally.
@@ -88,20 +74,6 @@ The structure may differ depending on the implementation.
 🌐 Live Demo
 
 Website: Visit My Portfolio
-
-📸 Preview
-
-Screenshots and previews of the website can be added here.
-
-📬 Contact
-
-Feel free to connect with me through the following platforms:
-
-GitHub: Your GitHub Profile
-
-LinkedIn: Your LinkedIn Profile
-
-Email: Your Email Address
 
 📄 License
 
